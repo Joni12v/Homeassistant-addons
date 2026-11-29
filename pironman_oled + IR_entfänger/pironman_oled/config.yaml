@@ -1,0 +1,18 @@
+name: Pironman 5 OLED
+version: "2.3.1"
+slug: pironman_oled
+description: OLED mit Weboberfläche, Home-Assistant-Entitäten und MQTT
+arch: [aarch64]
+startup: application
+boot: auto
+init: false
+devices: [/dev/i2c-1, /dev/gpiochip0]
+homeassistant_api: true
+services: [mqtt:need]
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:monitor-dashboard
+panel_title: Pironman OLED
+options: {}
+schema: {}
+

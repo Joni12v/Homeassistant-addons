@@ -1,0 +1,17 @@
+name: "Pi5 NeoPixel"
+version: "1.1.0"
+slug: "pi5_neopixel"
+description: "WS2812 RGB LEDs mit Animationen"
+arch:
+  - aarch64
+startup: application
+boot: auto
+init: false
+devices:
+  - /dev/spidev0.0
+services:
+  - mqtt:need
+options:
+  led_count: 4
+schema:
+  led_count: int(1,100)
